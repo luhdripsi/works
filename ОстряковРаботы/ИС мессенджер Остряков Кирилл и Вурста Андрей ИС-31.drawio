@@ -1,0 +1,161 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.15 Chrome/134.0.6998.205 Electron/35.2.1 Safari/537.36" version="26.2.15">
+  <diagram name="Страница — 1" id="gT18Ug8S10X-BVf3A-2L">
+    <mxGraphModel dx="1188" dy="708" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object label="Пользователь" id="EfWsgaWsB6QRZbDwXQLp-1">
+          <mxCell style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#000000;" parent="1" vertex="1">
+            <mxGeometry x="80" y="507" width="40" height="80" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Пользователь&lt;div&gt;(администратор группы)&lt;/div&gt;" id="EfWsgaWsB6QRZbDwXQLp-7">
+          <mxCell style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#000000;" parent="1" vertex="1">
+            <mxGeometry x="730" y="505" width="40" height="80" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-9" value="регистрация" style="ellipse;whiteSpace=wrap;html=1;fillColor=#97D077;" parent="1" vertex="1">
+          <mxGeometry x="255" y="335" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-10" value="поиск пользователей" style="ellipse;whiteSpace=wrap;html=1;fillColor=#97D077;" parent="1" vertex="1">
+          <mxGeometry x="250" y="405" width="110" height="63" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-13" value="создание групповых чатов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B5739D;" parent="1" vertex="1">
+          <mxGeometry x="475" y="532" width="110" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-14" value="отправка сообщений" style="ellipse;whiteSpace=wrap;html=1;fillColor=#97D077;" parent="1" vertex="1">
+          <mxGeometry x="250" y="485" width="110" height="63" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-15" value="упоминание пользователей&lt;div&gt;в групповых чатах&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B5739D;" parent="1" vertex="1">
+          <mxGeometry x="472.5" y="369" width="115" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-16" value="возможность администрировать группу" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B5739D;" parent="1" vertex="1">
+          <mxGeometry x="475" y="449" width="110" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-19" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.01;entryY=0.7;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="EfWsgaWsB6QRZbDwXQLp-9" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="130" y="535" as="sourcePoint" />
+            <mxPoint x="263.4114707947756" y="460.44653102644884" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-20" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="EfWsgaWsB6QRZbDwXQLp-36" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="130" y="530" as="sourcePoint" />
+            <mxPoint x="249" y="712.98" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-21" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="EfWsgaWsB6QRZbDwXQLp-35" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="130" y="535" as="sourcePoint" />
+            <mxPoint x="250" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-22" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="EfWsgaWsB6QRZbDwXQLp-14" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="130" y="535" as="sourcePoint" />
+            <mxPoint x="250" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-23" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="EfWsgaWsB6QRZbDwXQLp-10" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="130" y="535" as="sourcePoint" />
+            <mxPoint x="250" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-24" value="удаление пользователей из группового чата" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B5739D;" parent="1" vertex="1">
+          <mxGeometry x="475" y="616.5" width="110" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-25" value="создание группового опроса" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B5739D;" parent="1" vertex="1">
+          <mxGeometry x="475" y="699" width="110" height="71" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-26" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="532" as="sourcePoint" />
+            <mxPoint x="585.0000000000041" y="486" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-27" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="EfWsgaWsB6QRZbDwXQLp-15" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="530" as="sourcePoint" />
+            <mxPoint x="630" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-30" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="531" as="sourcePoint" />
+            <mxPoint x="585.0000000000041" y="571" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-31" value="" style="endArrow=classic;html=1;rounded=0;entryX=1.03;entryY=0.629;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="EfWsgaWsB6QRZbDwXQLp-24" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="529" as="sourcePoint" />
+            <mxPoint x="630" y="529" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-33" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.359;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="EfWsgaWsB6QRZbDwXQLp-48" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="130" y="532" as="sourcePoint" />
+            <mxPoint x="80" y="532" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-34" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="EfWsgaWsB6QRZbDwXQLp-25" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="530" as="sourcePoint" />
+            <mxPoint x="630" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-35" value="возможность созваниваться" style="ellipse;whiteSpace=wrap;html=1;fillColor=#97D077;" parent="1" vertex="1">
+          <mxGeometry x="250" y="555" width="110" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-36" value="отправка мультимедиа" style="ellipse;whiteSpace=wrap;html=1;fillColor=#97D077;" parent="1" vertex="1">
+          <mxGeometry x="250" y="635" width="110" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-37" value="АИС мессенджер&quot;ВОнлайне&quot;" style="whiteSpace=wrap;html=1;fillColor=#A9C4EB;" parent="1" vertex="1">
+          <mxGeometry x="329" y="40" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-40" value="поиск пользователей" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B5739D;" parent="1" vertex="1">
+          <mxGeometry x="475" y="785" width="110" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-41" value="отправка сообщений" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B5739D;" parent="1" vertex="1">
+          <mxGeometry x="475" y="289" width="110" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-42" value="отправка мультимедиа" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B5739D;" parent="1" vertex="1">
+          <mxGeometry x="475" y="859" width="110" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-43" value="" style="endArrow=classic;html=1;rounded=0;entryX=1.02;entryY=0.4;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="EfWsgaWsB6QRZbDwXQLp-40" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="533" as="sourcePoint" />
+            <mxPoint x="650" y="828" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-44" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="EfWsgaWsB6QRZbDwXQLp-42" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="533" as="sourcePoint" />
+            <mxPoint x="690" y="888" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-45" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="EfWsgaWsB6QRZbDwXQLp-41" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="533" as="sourcePoint" />
+            <mxPoint x="627.5" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="EfWsgaWsB6QRZbDwXQLp-9" target="EfWsgaWsB6QRZbDwXQLp-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-48" value="запись и отправка голосовых сообщений" style="ellipse;whiteSpace=wrap;html=1;fillColor=#97D077;" parent="1" vertex="1">
+          <mxGeometry x="255" y="715" width="110" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-49" value="отслеживание времени отправки сообщений" style="ellipse;whiteSpace=wrap;html=1;fillColor=#97D077;" parent="1" vertex="1">
+          <mxGeometry x="245" y="801" width="115" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="EfWsgaWsB6QRZbDwXQLp-50" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="EfWsgaWsB6QRZbDwXQLp-49" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="130" y="533" as="sourcePoint" />
+            <mxPoint x="270" y="832" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
